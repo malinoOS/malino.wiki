@@ -1,4 +1,6 @@
-To create a new malino project, run `malino new <your project name here>`, replacing `<your project name here>` with the name of your project.
+To create a new malino project **in Go**, make a new folder for your project and cd into it like this: `mkdir <proj> && cd <proj>`. Then run `malino new -go`
+
+To create a new malino project **in C#**, make a new folder for your project and cd into it like this: `mkdir <proj> && cd <proj>`. Then run `malino new -cs`
 
 To compile your project, run `malino build`.
 
