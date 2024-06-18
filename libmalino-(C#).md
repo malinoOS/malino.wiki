@@ -35,7 +35,7 @@
 
 
 ---
-##### M:libmalino.malino.SpawnProcess(System.String,System.String,System.String[],System.Boolean,System.String[])
+##### M:libmalino.malino.SpawnProcess(string path, string startDir, string[] environmentVariables, bool wait, string[] args)
 
  Spawns a process on the system.
 
