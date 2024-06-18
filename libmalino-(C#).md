@@ -1,4 +1,4 @@
-## libmalino-cs ##
+> I know this is the worst documentation ever, but it will be fixed shortly.
 
 # T:libmalino.malino
 
