@@ -206,6 +206,12 @@ This will throw an exception of the errno message if an error happened while spa
 
 
 
+##### M:libmalino.malinoIO.UserLine
+
+  Reads a line from the user, always use this function instead of C#'s built-in way, because backspace
+
+
+
 ---
 # T:libmalino.LINUX_REBOOT
 
