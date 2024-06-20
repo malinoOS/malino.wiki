@@ -2,8 +2,7 @@
 
 ## From the Debian package (Debian/Ubuntu)
 1. Download the .deb file from the releases tab.
-2. Download requirements. On Debian-based distros, run `sudo apt install libc++1 xorriso mtools golang-go qemu-system-x86 qemu-system-gui 7zip`.
-3. Run `sudo dpkg -i ~/Downloads/malino-stable-*`
+3. Run `sudo apt install ~/Downloads/malino-stable-*`
 
 ## From source (Debian/Ubuntu)
 1. Download requirements. On Debian-based distros, run `sudo apt install libc++1 xorriso mtools git make golang-go qemu-system-x86 qemu-system-gui 7zip clang`.
