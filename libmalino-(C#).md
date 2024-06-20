@@ -33,7 +33,7 @@ Returns: if wait=true, the return code, if wait=false, 0. This will throw an exc
 public static int SpawnProcess(string path, string startDir, string[] environmentVariables, bool wait, string[] args) 
 ```
 ---
-Mounts /proc. /proc is recommended if you want your OS to like do stuff.
+Mounts /proc. /proc is recommended if you want your OS to do stuff.
 ```cs
 public static void MountProcFS() 
 ```
@@ -43,7 +43,7 @@ Unmounts /proc.
 public static void UnmountProcFS() 
 ```
 ---
-Mounts /dev. /dev is also recommended if you want your OS to like do stuff.
+Mounts /dev. /dev is also recommended if you want your OS to do stuff.
 ```cs
 public static void MountDevFS() 
 ```
@@ -143,7 +143,7 @@ public static Event[] AllEvents()
 ---
 Functions for some general stuff relating to input/output from/to the the user.
 ```cs
-public class malinoIO
+public class malinoIO 
 ```
 ## Class `malinoIO`
 ---
