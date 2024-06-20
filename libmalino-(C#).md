@@ -2,9 +2,9 @@
 
 Core functions.
 ```cs
-public class malino  // stfu c#, that's the naming style of malino
+public class malino
 ```
-## malino
+## Class `malino`
 ---
 Syncs filesystems then shuts down the computer. If it fails then it will throw an exception of the Errno message.
 ```cs
@@ -57,7 +57,7 @@ A simple class for handling errors in P/Invoked C code.
 ```cs
 public class Errno 
 ```
-## Errno
+## Class `Errno`
 ---
 Gets the error message for an Errno message. See all possible messages with `errno -l`
 ```cs
@@ -68,6 +68,7 @@ An event.
 ```cs
 public struct Event 
 ```
+## Struct `Event`
 ---
 Identification number for the event. Stored in chronological order automatically.
 ```cs
@@ -103,7 +104,7 @@ An event logger.
 ```cs
 public class EventLogger 
 ```
-## EventLogger
+## Class `EventLogger`
 ---
 The global event slice. Stores all known events that your OS made.
 ```cs
@@ -142,9 +143,9 @@ public static Event[] AllEvents()
 ---
 Functions for some general stuff relating to input/output from/to the the user.
 ```cs
-public class malinoIO 
+public class malinoIO
 ```
-## malinoIO
+## Class `malinoIO`
 ---
 Clears the screen.
 ```cs
@@ -168,7 +169,7 @@ libmsb does exactly this. While malino could just make bindings for libc's sysca
 ```cs
 public class MsbBindings
 ```
-## MsbBindings
+## Class `MsbBindings`
 ---
 A bind for sync() in libc: https://man7.org/linux/man-pages/man2/sync.2.html.
 
