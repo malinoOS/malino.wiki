@@ -6,31 +6,6 @@
 import "github.com/malinoOS/malino/libmalino"
 ```
 
-## Index
-
-- [Variables](<#variables>)
-- [func ClearScreen\(\)](<#ClearScreen>)
-- [func LogDebug\(Data string, Caller string\)](<#LogDebug>)
-- [func LogError\(Data string, Caller string\)](<#LogError>)
-- [func LogInfo\(Data string, Caller string\)](<#LogInfo>)
-- [func LogWarning\(Data string, Caller string\)](<#LogWarning>)
-- [func MountDevFS\(\) error](<#MountDevFS>)
-- [func MountProcFS\(\) error](<#MountProcFS>)
-- [func RebootComputer\(\) error](<#RebootComputer>)
-- [func ResetTerminalMode\(\)](<#ResetTerminalMode>)
-- [func SetNonCanonicalMode\(\) error](<#SetNonCanonicalMode>)
-- [func ShutdownComputer\(\) error](<#ShutdownComputer>)
-- [func SpawnProcess\(path string, startDir string, environmentVariables \[\]string, wait bool, args ...string\) \(int, error\)](<#SpawnProcess>)
-- [func SystemUptimeAsFloat\(\) float64](<#SystemUptimeAsFloat>)
-- [func SystemUptimeAsInt\(\) int](<#SystemUptimeAsInt>)
-- [func UnmountDevFS\(\) error](<#UnmountDevFS>)
-- [func UnmountProcFS\(\) error](<#UnmountProcFS>)
-- [func UserLine\(\) string](<#UserLine>)
-- [type Event](<#Event>)
-  - [func AllEvents\(\) \[\]Event](<#AllEvents>)
-  - [func LatestEvent\(\) Event](<#LatestEvent>)
-
-
 ## Variables
 
 <a name="Events"></a>The global event slice. Stores all known events that your OS made.
