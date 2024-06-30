@@ -5,7 +5,7 @@
 3. Run `sudo apt install ~/Downloads/malino-stable-*`
 
 ## From source (Debian/Ubuntu)
-1. Download requirements. On Debian-based distros, run `sudo apt install libc++1 xorriso mtools git make golang-go qemu-system-x86 qemu-system-gui 7zip clang`.
+1. Download requirements. On Debian-based distros, run `sudo apt install libc++1 xorriso mtools git make golang-go qemu-system-x86 qemu-system-gui 7zip clang grub-pc-bin`.
 2. Clone the repository with `git clone https://github.com/malinoOS/malino`
 3. Open a terminal and CD into the repository.
 4. Run `make dotnet` to install .NET 8.0.
