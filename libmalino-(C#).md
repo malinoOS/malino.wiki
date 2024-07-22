@@ -2,7 +2,7 @@
 
 Core functions.
 ```cs
-public class malino
+public class malino 
 ```
 ## Class `malino`
 ---
@@ -51,6 +51,11 @@ public static void MountDevFS()
 Unmounts /dev.
 ```cs
 public static void UnmountDevFS() 
+```
+---
+Loads a Linux kernel module (.ko format).
+```cs
+public static void LoadKernelModule(string path) 
 ```
 ---
 A simple class for handling errors in P/Invoked C code.
@@ -147,7 +152,7 @@ public class malinoIO
 ```
 ## Class `malinoIO`
 ---
-Clears the screen.
+Clears the screen. Because Console.Clear() doesn't work for some reason.
 ```cs
 public static void ClearScreen() 
 ```
@@ -245,6 +250,11 @@ public static extern int ForkExec(string path, string[] argv, string[] envp, boo
 Calls a direct Linux system call.
 ```cs
 public static extern int Syscall(long rax, long rdi, long rsi, long rdx, long r10, long r8, long r9)
+```
+---
+Loads a Linux kernel module (.ko format). USE LIBMALINO.MALINO.LOADKERNELMODULE() INSTEAD!!!!
+```cs
+public static extern int LoadKernelModule(string path, string param)
 ```
 ---
 
