@@ -25,6 +25,16 @@ You can also download files at compile time to be included. you can do this like
 
 If you're including a program, you also need to include it's dependencies. You can do this by running `ldd <program_path>` on your computer, and include the filepaths for libraries it returns.
 
+## `modpack <pack>`
+
+modpack is an instruction that includes Linux kernel modules in your OS. Kernel modules are required for things like USB, mouse support, etc...
+
+There are currently 3 modpacks you can load:
+
+- `usb` - This is just an XHCI driver for now, should make simple USB devices work.
+- `usbhid` - This is for stuff like a USB keyboard or a USB mouse.
+- `mouse` - A collection of drivers for different mouse types. USB mice are handled by `usbhid`.
+
 ## Example config file (Go):
 
 ```
